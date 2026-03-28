@@ -1,0 +1,244 @@
+/* Fonts & Reset */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap');
+* {
+  margin: 0; padding: 0; box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+body {
+  background: #fff0f6;
+  color: #6b2c40;
+  transition: background 0.4s, color 0.4s;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+body.dark {
+  background: #1e1e2f;
+  color: #f8d7e3;
+}
+
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 30px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+/* Top bar */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: transparent;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+/* Social links left */
+.social-links {
+  display: flex;
+  gap: 20px;
+}
+.social-links a {
+  color: #6b2c40;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 1.1rem;
+  transition: color 0.3s;
+}
+.social-links a:hover {
+  color: #d6336c;
+}
+body.dark .social-links a {
+  color: #f8d7e3;
+}
+body.dark .social-links a:hover {
+  color: #ff85a2;
+}
+
+/* Controls right */
+.controls {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+button {
+  cursor: pointer;
+  background: none;
+  border: 2px solid #6b2c40;
+  color: #6b2c40;
+  padding: 6px 15px;
+  border-radius: 20px;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+button:hover {
+  background: #d6336c;
+  color: white;
+  border-color: #d6336c;
+}
+body.dark button {
+  border-color: #f8d7e3;
+  color: #f8d7e3;
+}
+body.dark button:hover {
+  background: #ff85a2;
+  border-color: #ff85a2;
+  color: #1e1e2f;
+}
+
+/* Main content */
+.main-content {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+/* Left content */
+.left-content {
+  flex: 1 1 500px;
+  max-width: 600px;
+}
+.left-content h1 {
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+.headline {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #d6336c;
+  height: 2rem;
+  margin-bottom: 20px;
+  min-height: 32px;
+}
+.intro-para {
+  font-size: 1.1rem;
+  font-weight: 300;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  color: #502637;
+}
+body.dark .intro-para {
+  color: #f0c8d9;
+}
+
+/* Two columns for projects/contact */
+.two-columns {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+.column {
+  flex: 1 1 300px;
+  background: #ffd6e8;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 6px 12px rgba(214, 51, 108, 0.3);
+  transition: background 0.4s, box-shadow 0.4s;
+}
+body.dark .column {
+  background: #3a2543;
+  box-shadow: 0 6px 12px rgba(255, 133, 162, 0.3);
+}
+.column h3 {
+  margin-bottom: 15px;
+  color: #a32857;
+  font-weight: 600;
+  border-bottom: 2px solid #d6336c;
+  padding-bottom: 5px;
+}
+.column ul {
+  list-style: disc inside;
+  color: #502637;
+  font-weight: 300;
+}
+body.dark .column ul {
+  color: #f0c8d9;
+}
+
+/* Resume & Certifications sections */
+.small-sections {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+.small-section {
+  flex: 1 1 250px;
+  background: #ffe6f0;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(214, 51, 108, 0.2);
+  color: #6b2c40;
+  font-weight: 500;
+  text-align: center;
+  cursor: pointer;
+  transition: background 0.3s, color 0.3s;
+}
+.small-section:hover {
+  background: #d6336c;
+  color: white;
+  box-shadow: 0 6px 14px rgba(214, 51, 108, 0.5);
+}
+body.dark .small-section {
+  background: #442c48;
+  color: #f8d7e3;
+  box-shadow: 0 4px 10px rgba(255, 133, 162, 0.2);
+}
+body.dark .small-section:hover {
+  background: #ff85a2;
+  color: #1e1e2f;
+  box-shadow: 0 6px 14px rgba(255, 133, 162, 0.7);
+}
+
+/* Right side picture */
+.right-content {
+  flex: 1 1 300px;
+  max-width: 350px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 12px 20px rgba(214, 51, 108, 0.4);
+  transition: box-shadow 0.4s;
+}
+.right-content img {
+  width: 100%;
+  display: block;
+}
+body.dark .right-content {
+  box-shadow: 0 12px 20px rgba(255, 133, 162, 0.6);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .main-content {
+    flex-direction: column;
+    align-items: center;
+  }
+  .two-columns {
+    flex-direction: column;
+  }
+  .column {
+    max-width: 100%;
+  }
+  .right-content {
+    max-width: 100%;
+    width: 280px;
+    margin-top: 30px;
+  }
+}
+
+/* Menu (dummy for now) */
+.menu-button {
+  font-size: 1.2rem;
+  border-radius: 50px;
+}
